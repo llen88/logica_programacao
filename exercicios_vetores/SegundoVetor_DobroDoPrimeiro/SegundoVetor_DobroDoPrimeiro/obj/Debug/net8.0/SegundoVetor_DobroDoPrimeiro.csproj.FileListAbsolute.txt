@@ -1,0 +1,14 @@
+C:\Users\victor\source\repos\SegundoVetor_DobroDoPrimeiro\SegundoVetor_DobroDoPrimeiro\bin\Debug\net8.0\SegundoVetor_DobroDoPrimeiro.exe
+C:\Users\victor\source\repos\SegundoVetor_DobroDoPrimeiro\SegundoVetor_DobroDoPrimeiro\bin\Debug\net8.0\SegundoVetor_DobroDoPrimeiro.deps.json
+C:\Users\victor\source\repos\SegundoVetor_DobroDoPrimeiro\SegundoVetor_DobroDoPrimeiro\bin\Debug\net8.0\SegundoVetor_DobroDoPrimeiro.runtimeconfig.json
+C:\Users\victor\source\repos\SegundoVetor_DobroDoPrimeiro\SegundoVetor_DobroDoPrimeiro\bin\Debug\net8.0\SegundoVetor_DobroDoPrimeiro.dll
+C:\Users\victor\source\repos\SegundoVetor_DobroDoPrimeiro\SegundoVetor_DobroDoPrimeiro\bin\Debug\net8.0\SegundoVetor_DobroDoPrimeiro.pdb
+C:\Users\victor\source\repos\SegundoVetor_DobroDoPrimeiro\SegundoVetor_DobroDoPrimeiro\obj\Debug\net8.0\SegundoVetor_DobroDoPrimeiro.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\victor\source\repos\SegundoVetor_DobroDoPrimeiro\SegundoVetor_DobroDoPrimeiro\obj\Debug\net8.0\SegundoVetor_DobroDoPrimeiro.AssemblyInfoInputs.cache
+C:\Users\victor\source\repos\SegundoVetor_DobroDoPrimeiro\SegundoVetor_DobroDoPrimeiro\obj\Debug\net8.0\SegundoVetor_DobroDoPrimeiro.AssemblyInfo.cs
+C:\Users\victor\source\repos\SegundoVetor_DobroDoPrimeiro\SegundoVetor_DobroDoPrimeiro\obj\Debug\net8.0\SegundoVetor_DobroDoPrimeiro.csproj.CoreCompileInputs.cache
+C:\Users\victor\source\repos\SegundoVetor_DobroDoPrimeiro\SegundoVetor_DobroDoPrimeiro\obj\Debug\net8.0\SegundoVetor_DobroDoPrimeiro.dll
+C:\Users\victor\source\repos\SegundoVetor_DobroDoPrimeiro\SegundoVetor_DobroDoPrimeiro\obj\Debug\net8.0\refint\SegundoVetor_DobroDoPrimeiro.dll
+C:\Users\victor\source\repos\SegundoVetor_DobroDoPrimeiro\SegundoVetor_DobroDoPrimeiro\obj\Debug\net8.0\SegundoVetor_DobroDoPrimeiro.pdb
+C:\Users\victor\source\repos\SegundoVetor_DobroDoPrimeiro\SegundoVetor_DobroDoPrimeiro\obj\Debug\net8.0\SegundoVetor_DobroDoPrimeiro.genruntimeconfig.cache
+C:\Users\victor\source\repos\SegundoVetor_DobroDoPrimeiro\SegundoVetor_DobroDoPrimeiro\obj\Debug\net8.0\ref\SegundoVetor_DobroDoPrimeiro.dll

@@ -1,0 +1,14 @@
+C:\Users\victor\source\repos\TerceiroVetorIntersecao\TerceiroVetorIntersecao\bin\Debug\net8.0\TerceiroVetorIntersecao.exe
+C:\Users\victor\source\repos\TerceiroVetorIntersecao\TerceiroVetorIntersecao\bin\Debug\net8.0\TerceiroVetorIntersecao.deps.json
+C:\Users\victor\source\repos\TerceiroVetorIntersecao\TerceiroVetorIntersecao\bin\Debug\net8.0\TerceiroVetorIntersecao.runtimeconfig.json
+C:\Users\victor\source\repos\TerceiroVetorIntersecao\TerceiroVetorIntersecao\bin\Debug\net8.0\TerceiroVetorIntersecao.dll
+C:\Users\victor\source\repos\TerceiroVetorIntersecao\TerceiroVetorIntersecao\bin\Debug\net8.0\TerceiroVetorIntersecao.pdb
+C:\Users\victor\source\repos\TerceiroVetorIntersecao\TerceiroVetorIntersecao\obj\Debug\net8.0\TerceiroVetorIntersecao.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\victor\source\repos\TerceiroVetorIntersecao\TerceiroVetorIntersecao\obj\Debug\net8.0\TerceiroVetorIntersecao.AssemblyInfoInputs.cache
+C:\Users\victor\source\repos\TerceiroVetorIntersecao\TerceiroVetorIntersecao\obj\Debug\net8.0\TerceiroVetorIntersecao.AssemblyInfo.cs
+C:\Users\victor\source\repos\TerceiroVetorIntersecao\TerceiroVetorIntersecao\obj\Debug\net8.0\TerceiroVetorIntersecao.csproj.CoreCompileInputs.cache
+C:\Users\victor\source\repos\TerceiroVetorIntersecao\TerceiroVetorIntersecao\obj\Debug\net8.0\TerceiroVetorIntersecao.dll
+C:\Users\victor\source\repos\TerceiroVetorIntersecao\TerceiroVetorIntersecao\obj\Debug\net8.0\refint\TerceiroVetorIntersecao.dll
+C:\Users\victor\source\repos\TerceiroVetorIntersecao\TerceiroVetorIntersecao\obj\Debug\net8.0\TerceiroVetorIntersecao.pdb
+C:\Users\victor\source\repos\TerceiroVetorIntersecao\TerceiroVetorIntersecao\obj\Debug\net8.0\TerceiroVetorIntersecao.genruntimeconfig.cache
+C:\Users\victor\source\repos\TerceiroVetorIntersecao\TerceiroVetorIntersecao\obj\Debug\net8.0\ref\TerceiroVetorIntersecao.dll

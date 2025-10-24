@@ -1,0 +1,14 @@
+C:\Users\victor\source\repos\trueBlubbeSort\trueBlubbeSort\bin\Debug\net8.0\trueBlubbeSort.exe
+C:\Users\victor\source\repos\trueBlubbeSort\trueBlubbeSort\bin\Debug\net8.0\trueBlubbeSort.deps.json
+C:\Users\victor\source\repos\trueBlubbeSort\trueBlubbeSort\bin\Debug\net8.0\trueBlubbeSort.runtimeconfig.json
+C:\Users\victor\source\repos\trueBlubbeSort\trueBlubbeSort\bin\Debug\net8.0\trueBlubbeSort.dll
+C:\Users\victor\source\repos\trueBlubbeSort\trueBlubbeSort\bin\Debug\net8.0\trueBlubbeSort.pdb
+C:\Users\victor\source\repos\trueBlubbeSort\trueBlubbeSort\obj\Debug\net8.0\trueBlubbeSort.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\victor\source\repos\trueBlubbeSort\trueBlubbeSort\obj\Debug\net8.0\trueBlubbeSort.AssemblyInfoInputs.cache
+C:\Users\victor\source\repos\trueBlubbeSort\trueBlubbeSort\obj\Debug\net8.0\trueBlubbeSort.AssemblyInfo.cs
+C:\Users\victor\source\repos\trueBlubbeSort\trueBlubbeSort\obj\Debug\net8.0\trueBlubbeSort.csproj.CoreCompileInputs.cache
+C:\Users\victor\source\repos\trueBlubbeSort\trueBlubbeSort\obj\Debug\net8.0\trueBlubbeSort.dll
+C:\Users\victor\source\repos\trueBlubbeSort\trueBlubbeSort\obj\Debug\net8.0\refint\trueBlubbeSort.dll
+C:\Users\victor\source\repos\trueBlubbeSort\trueBlubbeSort\obj\Debug\net8.0\trueBlubbeSort.pdb
+C:\Users\victor\source\repos\trueBlubbeSort\trueBlubbeSort\obj\Debug\net8.0\trueBlubbeSort.genruntimeconfig.cache
+C:\Users\victor\source\repos\trueBlubbeSort\trueBlubbeSort\obj\Debug\net8.0\ref\trueBlubbeSort.dll

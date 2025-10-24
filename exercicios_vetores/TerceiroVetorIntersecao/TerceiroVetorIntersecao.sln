@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35013.160
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TerceiroVetorIntersecao", "TerceiroVetorIntersecao\TerceiroVetorIntersecao.csproj", "{F51671C4-BFF2-4DE3-AFA0-5AD4C71CFDD0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F51671C4-BFF2-4DE3-AFA0-5AD4C71CFDD0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F51671C4-BFF2-4DE3-AFA0-5AD4C71CFDD0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F51671C4-BFF2-4DE3-AFA0-5AD4C71CFDD0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F51671C4-BFF2-4DE3-AFA0-5AD4C71CFDD0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BB32858B-6698-4FC5-AFA2-E8B6D2B8CCEE}
+	EndGlobalSection
+EndGlobal

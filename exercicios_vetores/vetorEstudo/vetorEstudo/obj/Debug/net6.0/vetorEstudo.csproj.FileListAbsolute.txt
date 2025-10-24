@@ -1,0 +1,14 @@
+C:\Users\victor\source\repos\vetorEstudo\vetorEstudo\bin\Debug\net6.0\vetorEstudo.exe
+C:\Users\victor\source\repos\vetorEstudo\vetorEstudo\bin\Debug\net6.0\vetorEstudo.deps.json
+C:\Users\victor\source\repos\vetorEstudo\vetorEstudo\bin\Debug\net6.0\vetorEstudo.runtimeconfig.json
+C:\Users\victor\source\repos\vetorEstudo\vetorEstudo\bin\Debug\net6.0\vetorEstudo.dll
+C:\Users\victor\source\repos\vetorEstudo\vetorEstudo\bin\Debug\net6.0\vetorEstudo.pdb
+C:\Users\victor\source\repos\vetorEstudo\vetorEstudo\obj\Debug\net6.0\vetorEstudo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\victor\source\repos\vetorEstudo\vetorEstudo\obj\Debug\net6.0\vetorEstudo.AssemblyInfoInputs.cache
+C:\Users\victor\source\repos\vetorEstudo\vetorEstudo\obj\Debug\net6.0\vetorEstudo.AssemblyInfo.cs
+C:\Users\victor\source\repos\vetorEstudo\vetorEstudo\obj\Debug\net6.0\vetorEstudo.csproj.CoreCompileInputs.cache
+C:\Users\victor\source\repos\vetorEstudo\vetorEstudo\obj\Debug\net6.0\vetorEstudo.dll
+C:\Users\victor\source\repos\vetorEstudo\vetorEstudo\obj\Debug\net6.0\refint\vetorEstudo.dll
+C:\Users\victor\source\repos\vetorEstudo\vetorEstudo\obj\Debug\net6.0\vetorEstudo.pdb
+C:\Users\victor\source\repos\vetorEstudo\vetorEstudo\obj\Debug\net6.0\vetorEstudo.genruntimeconfig.cache
+C:\Users\victor\source\repos\vetorEstudo\vetorEstudo\obj\Debug\net6.0\ref\vetorEstudo.dll

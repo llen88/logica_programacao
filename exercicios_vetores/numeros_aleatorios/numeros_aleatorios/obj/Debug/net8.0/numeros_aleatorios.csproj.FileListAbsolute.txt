@@ -1,0 +1,14 @@
+C:\Users\victor\source\repos\numeros_aleatorios\numeros_aleatorios\bin\Debug\net8.0\numeros_aleatorios.exe
+C:\Users\victor\source\repos\numeros_aleatorios\numeros_aleatorios\bin\Debug\net8.0\numeros_aleatorios.deps.json
+C:\Users\victor\source\repos\numeros_aleatorios\numeros_aleatorios\bin\Debug\net8.0\numeros_aleatorios.runtimeconfig.json
+C:\Users\victor\source\repos\numeros_aleatorios\numeros_aleatorios\bin\Debug\net8.0\numeros_aleatorios.dll
+C:\Users\victor\source\repos\numeros_aleatorios\numeros_aleatorios\bin\Debug\net8.0\numeros_aleatorios.pdb
+C:\Users\victor\source\repos\numeros_aleatorios\numeros_aleatorios\obj\Debug\net8.0\numeros_aleatorios.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\victor\source\repos\numeros_aleatorios\numeros_aleatorios\obj\Debug\net8.0\numeros_aleatorios.AssemblyInfoInputs.cache
+C:\Users\victor\source\repos\numeros_aleatorios\numeros_aleatorios\obj\Debug\net8.0\numeros_aleatorios.AssemblyInfo.cs
+C:\Users\victor\source\repos\numeros_aleatorios\numeros_aleatorios\obj\Debug\net8.0\numeros_aleatorios.csproj.CoreCompileInputs.cache
+C:\Users\victor\source\repos\numeros_aleatorios\numeros_aleatorios\obj\Debug\net8.0\numeros_aleatorios.dll
+C:\Users\victor\source\repos\numeros_aleatorios\numeros_aleatorios\obj\Debug\net8.0\refint\numeros_aleatorios.dll
+C:\Users\victor\source\repos\numeros_aleatorios\numeros_aleatorios\obj\Debug\net8.0\numeros_aleatorios.pdb
+C:\Users\victor\source\repos\numeros_aleatorios\numeros_aleatorios\obj\Debug\net8.0\numeros_aleatorios.genruntimeconfig.cache
+C:\Users\victor\source\repos\numeros_aleatorios\numeros_aleatorios\obj\Debug\net8.0\ref\numeros_aleatorios.dll
